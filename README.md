@@ -1,4 +1,4 @@
-# MiAsesor Financiero 🤖💰
+# MiAsesor Financiero FinBot 🤖💰
 
 Plataforma EdTech de educación financiera con simulador interactivo y chatbot IA, diseñada para el mercado chileno.
 
